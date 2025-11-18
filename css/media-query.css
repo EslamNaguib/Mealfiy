@@ -1,0 +1,317 @@
+/* _______________________________________ Container _______________________________________ */
+
+@media screen and (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+}
+
+@media screen and (max-width: 1400px) {
+    .container {
+        max-width: 1140px;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        max-width: 540px;
+    }
+}
+
+
+/* _______________________________________ Header & navbar _______________________________________ */
+
+@media screen and (min-width: 1200px) {
+    .navbar {
+        .menu-icon {
+            display: none;
+        }
+    }
+}
+
+
+@media screen and (max-width: 1200px) {
+    .navbar {
+
+        .navlinks {
+            transform: translateX(100%);
+            position: absolute;
+            z-index: 9999;
+            width: 350px;
+            height: 100%;
+            background-color: var(--white-background);
+            border-left: 2px solid #f1f1f1;
+            right: 0;
+            top: 0;
+            flex-direction: column;
+            transition: transform 400ms;
+        }
+
+        .menu-icon {
+            display: block;
+        }
+
+        .mode-icon {
+            margin-left: auto;
+            margin-right: .625rem;
+        }
+    }
+
+}
+
+@media (max-width: 550px) {
+    .header-nav {
+        .container {
+            padding-inline: .9375rem;
+        }
+    }
+}
+
+/* _______________________________________ Home Section _______________________________________ */
+
+@media screen and (min-width: 1200px) {
+    div.home {
+        min-height: 100vh;
+    }
+}
+
+
+@media (max-width: 992px) {
+    div.home {
+        .container {
+            width: 100%;
+            align-items: center;
+            text-align: center;
+            flex-direction: column-reverse;
+            gap: 3.125rem;
+
+            .text {
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+
+                h2 {
+                    width: 100%;
+                }
+
+                .home-btns {
+                    .btn-main {
+                        border-radius: 50px;
+                    }
+                }
+            }
+
+            .home-btns {
+                justify-content: center;
+            }
+
+            .ani-img {
+                width: 95%;
+            }
+        }
+
+
+    }
+}
+
+
+/* _______________________________________ Chefs Section _______________________________________ */
+
+
+
+@media (max-width: 992px) {
+    .chefs {
+        .cards {
+            .card {
+                width: calc(var(--width-calc) / 2);
+
+                &:hover {
+                    transform: scale(1);
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .chefs {
+        .cards {
+            justify-content: center;
+
+            .card {
+                width: 95%;
+            }
+        }
+    }
+}
+
+
+/* _______________________________________ Gallary Section _______________________________________ */
+
+
+
+@media (max-width: 1200px) {
+    .gallary {
+        .masorny-layout {
+            height: 845px;
+
+        }
+    }
+}
+
+@media (max-width: 992px) {
+    .gallary {
+        .masorny-layout {
+            height: 1405px;
+
+            .pic {
+                width: calc(calc(100% - 1.25rem * 2) / 2);
+            }
+
+            .pic-1 {
+                order: 1;
+            }
+
+            .pic-2 {
+                order: 5;
+            }
+
+            .pic-3 {
+                order: 2;
+            }
+
+            .pic-4 {
+                order: 3;
+            }
+
+            .pic-5 {
+                order: 5;
+            }
+
+            .pic-6 {
+                order: 5;
+            }
+
+            .pic-7 {
+                order: 4;
+            }
+
+        }
+    }
+}
+
+
+@media (max-width: 768px) {
+    .gallary {
+        .masorny-layout {
+            height: auto;
+
+            .pic {
+                width: 100%;
+            }
+
+            .pic-1 {
+                order: 1;
+            }
+
+            .pic-2 {
+                order: 5;
+            }
+
+            .pic-3 {
+                order: 2;
+            }
+
+            .pic-4 {
+                order: 3;
+            }
+
+            .pic-5 {
+                order: 5;
+            }
+
+            .pic-6 {
+                order: 5;
+            }
+
+            .pic-7 {
+                order: 4;
+            }
+        }
+    }
+}
+
+
+/* _______________________________________ Contact Section _______________________________________ */
+
+
+@media (max-width: 992px) {
+    form {
+        .user-details {
+            flex-wrap: wrap;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        .details {
+            .box {
+                width: 100% !important;
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding-inline: .9375rem;
+    }
+}
+
+
+/* _______________________________________ footer Section _______________________________________ */
+
+
+@media (max-width: 1200px) {
+
+    .sections-1,
+    .sections-3 {
+        width: calc(calc(100% - 1.25rem) / 2);
+        order: 1;
+    }
+
+    .footer .sections-2 {
+        width: 100%;
+        order: 2;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .sections-1,
+    .sections-3 {
+        width: 100%;
+        order: 1;
+    }
+
+    .footer .sections-2 {
+        width: 100%;
+        order: 2;
+    }
+}
